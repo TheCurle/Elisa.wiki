@@ -1,6 +1,6 @@
 WELCOME FORGECORD
 
-Specification Draft v3.1
+Specification Draft v3.5
 
 Elisa is a VM language to be run on top of a VM alike the JVM and/or CSR  
 It is to serve as a well constructed IL for Erythro and Minerva, and any other language that may want to share the Elisa backend.
