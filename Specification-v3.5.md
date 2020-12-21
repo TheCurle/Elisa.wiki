@@ -188,7 +188,7 @@ If x and y are determined to be not equal, then the comparison register is set t
 If the comparison generated an error, then the comparison register is filled with 1s.  
 
 ### COMPARE-LESS-THAN x y  
-If either x or y are the output of a DEREF instruction, then they are parsed as virtual addreses and the underlying values are compared.  
+If either x or y are the output of a DEREF instruction, then they are parsed as virtual addresses and the underlying values are compared.  
 If either x or y are value literals, that is used to compare.  
 
 If x is determined to be less than y, the comparison register is set to 1.  
@@ -196,7 +196,7 @@ If x is determined to be greater than or equal to y, the comparison register is 
 If the comparison generated an error, then the comparison register is filled with 1s.  
 
 ### COMPARE-GREATER-THAN x y  
-If either x or y are the output of a DEREF instruction, then they are parsed as virtual addreses and the underlying values are compared.  
+If either x or y are the output of a DEREF instruction, then they are parsed as virtual addresses and the underlying values are compared.  
 If either x or y are value literals, that is used to compare.  
 
 If x is determined to be greater than y, the comparison register is set to 1.  
