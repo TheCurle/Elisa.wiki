@@ -14,9 +14,9 @@ The VM uses a (as of yet) minimal instruction set:
 * DATA
 * LABEL
 * COMPARE-
- * EQUALITY
- * LESS-THAN
- * GREATER-THAN
+  * EQUALITY
+  * LESS-THAN
+  * GREATER-THAN
 * JUMP-IF
   * NOT-EQUAL
   * EQUAL
