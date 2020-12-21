@@ -1,6 +1,6 @@
 WELCOME FORGECORD
 
-Elisa is a VM language to be run on top of a VM alike the JVM and/or CSR
+Elisa is a VM language to be run on top of a VM alike the JVM and/or CSR  
 It is to serve as a well constructed IL for Erythro and Minerva, and any other language that may want to share the Elisa backend.
 
 The VM uses a (as of yet) minimal instruction set:
@@ -29,7 +29,7 @@ There is also a special instruction called META, that can only be used before an
 It defines metadata of the file, which are used to generate constraints for the back-end interpreter and assembler.  
 This allows you to define properties like 64bit-only code.  
 
-The VM is register based, as opposed to a stack machine design. That meaning, it has an undetermined number of registers r0 to r<infinity>.  
+The VM is register based, as opposed to a stack machine design. That meaning, it has an undetermined number of registers r0 to r\<infinity\>.  
 This allows the VM language to serve as a SSA (Static Single Assignment) IL for the languages described above.  
 This design allows for more thorough optimization passes, as well as making the backend interpreter/assembler a heckuvvalot simpler.  
 
