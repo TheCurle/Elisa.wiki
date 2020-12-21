@@ -99,16 +99,16 @@ The two INputs are multiplied together and the result is saved in the OUTput reg
 The first INput is divided by the last, and the result is saved in the OUTput register, if the register is not already used.  
 
 ## AND IN IN -> OUT
-For every bit in the inputs, they are compared to each other and the result of the boolean AND operator is stored, per bit, in the output.
+For every bit in the INputs, they are compared to each other and the result of the boolean AND operator is stored, per bit, in the OUTput.
 
 ## OR IN IN -> OUT
-For every bit in the inputs, they are compared to each other and the result of the boolean OR operator is stored, per bit, in the output.
+For every bit in the INputs, they are compared to each other and the result of the boolean OR operator is stored, per bit, in the OUTput.
 
 ## XOR IN IN -> OUT
-For every bit in the inputs, they are compared to each other and the result of the boolean XOR operator is stored, per bit, in the output.
+For every bit in the INputs, they are compared to each other and the result of the boolean XOR operator is stored, per bit, in the OUTput.
 
 ## NOT IN -> OUT
-For every bit in the input, the result of the boolean NOT operator is stored in the output.
+For every bit in the INput, the result of the boolean NOT operator is stored in the OUTput.
 
 
 ## DATA [STATIC] <UNTIL LINE BREAK>  
@@ -118,7 +118,7 @@ In the simplest case, you may use the STATIC keyword to save a string to be plac
  \> DATA STATIC "hello Forgecord"  
 
 The STATIC keyword enforces using operating system level protection, that the data is never written to. If an attempt is made, the program will generate a General Protection Fault, sometimes called a Segfault in *NIX operating systems.  
-The STATIC keyword may be ommitted to allow the data to be written to. This allows for creation of structs, and similar data structures.  
+The STATIC keyword may be omitted to allow the data to be written to. This allows for creation of structs, and similar data structures.  
 
 You may then lock this structure:  
  \> DATA int int int char int  
@@ -136,7 +136,7 @@ This is the equivalent of "DATA int int short int".
  \> DATA x0000000000400000 x1237A71F17125BDA x51516112 xBABDABDBADBFABBE  
 This is equivalent to "DATA int int short int" and saving these values individually.  
 
-Both of these examples may have "DATA" replaced with "DATA STATIC" to write-protect them. Note that in this case, the DATA intiailiser form is the only way to assign non-zero values to a DATA STATIC register. It is, in effect, write-once.  
+Both of these examples may have "DATA" replaced with "DATA STATIC" to write-protect them. Note that in this case, the DATA initiailiser form is the only way to assign non-zero values to a DATA STATIC register. It is, in effect, write-once.  
 
 As touched on above, you may use string constants in lieu of manually writing out the char values:  
  \> DATA STATIC "sup"  
@@ -245,12 +245,12 @@ It should be treated as a no-op on most systems.
 
 On systems where it is needed, it takes the input registers and places them into whatever place they are required to suit the needs of the calling convention.  
 It can therefore be treated as a stack wrapper for these systems.  
-Registers are placed into core regiters and on the stack in order of being passed here.  
+Registers are placed into core registers and on the stack in order of being passed here.  
 
 ## DEREF register -> OUTPUT  
 
 To allow for more thorough pointer usage, and to conform with the C standard, the DEREF instruction operates a lot like the * operator in C.  
-If you input a data register, the data indicated by that index is stored in OUTPUT. This will not generate an ISR unless there is external system modification occuring.  
+If you input a data register, the data indicated by that index is stored in OUTPUT. This will not generate an ISR unless there is external system modification occurring.  
 
 If you input a normal register, the DEREF parses the number stored within as an address, and return *(size_t*)registerValue.   
 This may generate an ISR, depending on the circumstances of the system running the code.  
@@ -298,7 +298,7 @@ This allows you to assign new values to mutable data structs:
    hello readers  
  
 ## DEBUG
-This instruction is akin to the 0xCA bytecode op - upon reading this, the intepreter shall seize execution but retain the global state.  
+This instruction is akin to the 0xCA bytecode op - upon reading this, the interpreter shall seize execution but retain the global state.  
 An assembler shall substitute this with an INT3 or similar operation.  
 
 It serves as a breakpoint.  
